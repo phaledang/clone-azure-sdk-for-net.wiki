@@ -1,3 +1,3 @@
-[[Install log]]
-[[run .net log]]
-[[run python log]]
+* [[Install log]]
+* [[run .net log]]
+* [[run python log]]
