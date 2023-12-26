@@ -1,4 +1,6 @@
 * [[Install log]]
+* [[Create azure resources]]
+* [[Init environment variable]]
 * [[run .net]]
 * [[run .net log]]
 * [[run python]]
