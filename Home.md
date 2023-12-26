@@ -1,4 +1,6 @@
 * [[Install log]]
+* [[run .net]]
 * [[run .net log]]
+* [[run python]]
 * [[run python log]]
 * [[Sources]]
