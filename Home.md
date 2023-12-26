@@ -13,6 +13,5 @@ Go to `https://portal.azure.com`, search for the resources you created.
 
 2. On the resource page, select **Delete** and follow the instructions to delete the resource. 
 
-## Sources
-
-[Azure AI Services documentation](https://docs.microsoft.com/azure/ai-services/what-are-ai-services)
+## Git Sources
+https://github.com/Azure/azure-sdk-for-net
