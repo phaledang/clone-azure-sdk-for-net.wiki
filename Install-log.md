@@ -19,5 +19,7 @@ https://dotnet.microsoft.com/en-us/download/dotnet/7.0/runtime?cid=getdotnetcore
 `pip install azure-ai-textanalytics==5.3.0`
 ## lab 2
 pip install azure-ai-textanalytics==5.3.0
+
 pip install azure-identity==1.5.0
+
 pip install azure-keyvault-secrets==4.2.0
