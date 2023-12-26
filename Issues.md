@@ -18,4 +18,7 @@ https://learn.microsoft.com/en-us/powershell/azure/install-azps-windows?view=azp
 #### Install on windows (run powershell as admin)
 Install-Module -Name Az -Repository PSGallery -Force
 
+#### Update on windows
+Update-Module -Name Az -Force
+
 #### Connect-AzAccount
