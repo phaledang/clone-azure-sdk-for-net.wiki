@@ -10,7 +10,7 @@ Get the information from the created Azure  resource
 ``{
     "AIServicesEndpoint": "YOUR_AI_SERVICES_ENDPOINT",
     "AIServicesKey": "YOUR_AI_SERVICES_KEY"
-``}
+} ``
 
 ### Python: Edit file Labfiles\01-use-azure-ai-services\Python\rest-client\.env
 
