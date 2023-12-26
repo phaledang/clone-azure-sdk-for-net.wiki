@@ -7,3 +7,8 @@ https://dotnet.microsoft.com/en-us/download/dotnet/7.0/runtime?cid=getdotnetcore
 
 ### dotnet add package Azure.AI.TextAnalytics
 dotnet add package Azure.AI.TextAnalytics --version 5.3.0
+
+# Python
+
+pip install python-dotenv
+
