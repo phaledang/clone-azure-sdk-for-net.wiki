@@ -12,3 +12,5 @@ https://dotnet.microsoft.com/en-us/download/dotnet/7.0/runtime?cid=getdotnetcore
 
 `pip install python-dotenv`
 
+`pip install azure-ai-textanalytics==5.3.0`
+
