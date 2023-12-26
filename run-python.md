@@ -1,6 +1,7 @@
 Open terminal in folder, run: 
 
 `python rest-client.py`
+
 ![image](https://github.com/phaledang/clone-azure-sdk-for-net/assets/22444241/c465e72b-ed5a-4cdb-b87e-87d670d96bb1)
 
 
