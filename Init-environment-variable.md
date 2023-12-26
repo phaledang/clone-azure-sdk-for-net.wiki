@@ -12,4 +12,8 @@ Labfiles\01-use-azure-ai-services\C-Sharp\rest-client\appsettings.json
 <img width="377" alt="image" src="https://github.com/phaledang/clone-azure-sdk-for-net/assets/22444241/824a3050-c5b2-4504-97c6-9d0f9ec0e4af">
 
 ### Python: Edit file Labfiles\01-use-azure-ai-services\Python\rest-client\.env
+Labfiles\01-use-azure-ai-services\Python\rest-client\.env
+
+Labfiles\01-use-azure-ai-services\Python\sdk-client\.env
+<img width="319" alt="image" src="https://github.com/phaledang/clone-azure-sdk-for-net/assets/22444241/42652a0b-ec6c-4999-8342-766705c3dba2">
 
