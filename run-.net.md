@@ -12,5 +12,6 @@ Open terminal in folder
 Run:
     ```
     pip install python-dotenv
+
     python rest-client.py
     ```
