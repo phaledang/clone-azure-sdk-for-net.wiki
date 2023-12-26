@@ -5,6 +5,7 @@
 * [[run .net log]]
 * [[run python]]
 * [[run python log]]
+* [[Issues]]
 * [[Sources]]
 
 ## Clean up resources
